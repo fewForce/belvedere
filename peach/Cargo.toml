@@ -1,0 +1,11 @@
+[package]
+name    = "peach"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "peach"
+path = "src/lib.rs"
+
+[dependencies]
+wrapper = { path = "../wrapper" }

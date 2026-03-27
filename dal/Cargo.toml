@@ -1,0 +1,12 @@
+[package]
+name    = "dal"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "dal"
+path = "src/lib.rs"
+
+[dependencies]
+bo      = { path = "../bo" }
+sea-orm = { workspace = true }

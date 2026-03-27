@@ -1,0 +1,8 @@
+[package]
+name    = "flog"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "flog"
+path = "src/lib.rs"

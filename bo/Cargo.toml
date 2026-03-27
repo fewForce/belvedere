@@ -1,0 +1,15 @@
+[package]
+name    = "bo"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "bo"
+path = "src/lib.rs"
+
+[dependencies]
+enumerations      = { path = "../enumerations" }
+macros            = { path = "../macros" }
+serde.workspace   = true
+sea-orm.workspace = true
+chrono.workspace  = true

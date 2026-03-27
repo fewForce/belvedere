@@ -1,0 +1,8 @@
+[package]
+name    = "error"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "error"
+path = "src/lib.rs"

@@ -1,0 +1,13 @@
+[package]
+name    = "enumerations"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "enumerations"
+path = "src/lib.rs"
+
+[dependencies]
+serde   = { workspace = true }
+sea-orm = { workspace = true }
+macros  = { path = "../macros" }

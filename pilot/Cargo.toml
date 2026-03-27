@@ -1,0 +1,16 @@
+[package]
+name    = "pilot"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "pilot"
+path = "src/main.rs"
+
+[dependencies]
+dal               = { path = "../dal" }
+bo                = { path = "../bo" }
+peach             = { path = "../peach" }
+tokio.workspace   = true
+sea-orm.workspace = true
+dotenvy.workspace = true

@@ -1,0 +1,8 @@
+[package]
+name    = "state"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "state"
+path = "src/lib.rs"
